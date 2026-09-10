@@ -1,127 +1,149 @@
 "use client";
 
-import { useState } from "react";
-import { Mail, Linkedin, Instagram, MessageCircle } from "lucide-react";
-import SectionHeading from "@/components/ui/SectionHeading";
-import Reveal from "@/components/ui/Reveal";
+import { useRef, useState } from "react";
 import { profile } from "@/lib/data";
 
-const contactLinks = [
-  { label: "Email", value: profile.email, href: `mailto:${profile.email}`, icon: Mail },
-  { label: "LinkedIn", value: "/in/shiyasvp", href: profile.linkedin, icon: Linkedin },
-  { label: "Instagram", value: "@shiyasvp", href: profile.instagram, icon: Instagram },
-  { label: "WhatsApp", value: "Chat directly", href: profile.whatsapp, icon: MessageCircle },
-];
-
 export default function Contact() {
-  const [status, setStatus] = useState<"idle" | "submitted">("idle");
+  const formRef = useRef<HTMLFormElement>(null);
+  const [note, setNote] = useState(
+    "Opens your email app with your project details ready to send."
+  );
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // Wire this up to your email/CRM provider of choice (Resend, Formspree, etc.)
-    setStatus("submitted");
+    const data = new FormData(formRef.current!);
+    const subject =
+      "Project enquiry from " + String(data.get("name")).trim();
+    const body =
+      "Hi Shiyas,\n\n" +
+      data.get("message") +
+      "\n\nName: " +
+      data.get("name") +
+      "\nEmail: " +
+      data.get("email") +
+      "\nBudget: " +
+      (data.get("budget") || "Not specified");
+    window.location.href =
+      "mailto:" +
+      profile.email +
+      "?subject=" +
+      encodeURIComponent(subject) +
+      "&body=" +
+      encodeURIComponent(body);
+    setNote(
+      "Your email app will open with your draft. If it doesn\u2019t open, use the email or WhatsApp link to get in touch."
+    );
   }
 
   return (
-    <section id="contact" className="section container-px mx-auto max-w-7xl">
-      <SectionHeading
-        eyebrow="Contact"
-        title="Let's Build Something Great Together"
-        description="Tell me about your business and where you want it to go. I'll follow up within one business day."
-      />
-
-      <div className="mt-16 grid lg:grid-cols-[0.8fr_1.2fr] gap-10">
-        <Reveal>
-          <div className="space-y-4">
-            {contactLinks.map((link) => (
+    <section className="contact section" id="contact">
+      <div className="wrap">
+        <p className="eyebrow">HAVE A BRAND TO GROW?</p>
+        <div className="contact-heading">
+          <h2>
+            Let&apos;s make
+            <br />
+            <span>your next move.</span>
+          </h2>
+          <a
+            className="contact-circle"
+            href={profile.whatsapp}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Start a conversation on WhatsApp"
+          >
+            ↗
+          </a>
+        </div>
+        <div className="contact-grid">
+          <div>
+            <p>
+              Tell me what you&apos;re building.
+              <br />
+              Let&apos;s find the right way to grow it.
+            </p>
+            <a className="email" href={`mailto:${profile.email}`}>
+              {profile.email}
+            </a>
+            <div className="socials">
               <a
-                key={link.label}
-                href={link.href}
-                target={link.href.startsWith("http") ? "_blank" : undefined}
+                href={profile.linkedin}
+                target="_blank"
                 rel="noreferrer"
-                className="glass glass-hover rounded-2xl p-5 flex items-center gap-4"
               >
-                <span className="w-10 h-10 rounded-full bg-card flex items-center justify-center text-accent">
-                  <link.icon size={18} />
-                </span>
-                <span>
-                  <span className="block text-xs text-text-secondary">
-                    {link.label}
-                  </span>
-                  <span className="block text-sm font-medium">{link.value}</span>
-                </span>
+                LinkedIn ↗
               </a>
-            ))}
+              <a
+                href={profile.instagram}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Instagram ↗
+              </a>
+              <a
+                href={profile.whatsapp}
+                target="_blank"
+                rel="noreferrer"
+              >
+                WhatsApp ↗
+              </a>
+            </div>
           </div>
-        </Reveal>
 
-        <Reveal delay={0.1}>
-          <form onSubmit={handleSubmit} className="glass rounded-3xl p-8 space-y-5">
-            <div className="grid sm:grid-cols-2 gap-5">
-              <div>
-                <label htmlFor="name" className="text-xs text-text-secondary">
-                  Name
-                </label>
+          <form
+            id="contact-form"
+            ref={formRef}
+            onSubmit={handleSubmit}
+          >
+            <div className="form-row">
+              <label>
+                Your name
                 <input
-                  id="name"
+                  maxLength={120}
                   name="name"
+                  autoComplete="name"
                   required
-                  className="mt-2 w-full bg-transparent border border-border rounded-xl px-4 py-3 text-sm focus:border-accent transition-colors"
-                  placeholder="Your name"
+                  placeholder="Name"
                 />
-              </div>
-              <div>
-                <label htmlFor="email" className="text-xs text-text-secondary">
-                  Email
-                </label>
+              </label>
+              <label>
+                Email address
                 <input
-                  id="email"
+                  maxLength={254}
                   name="email"
                   type="email"
+                  autoComplete="email"
                   required
-                  className="mt-2 w-full bg-transparent border border-border rounded-xl px-4 py-3 text-sm focus:border-accent transition-colors"
                   placeholder="you@company.com"
                 />
-              </div>
-            </div>
-
-            <div>
-              <label htmlFor="budget" className="text-xs text-text-secondary">
-                Project budget (optional)
               </label>
+            </div>
+            <label>
+              Project budget <span>(optional)</span>
               <input
-                id="budget"
+                maxLength={100}
                 name="budget"
-                className="mt-2 w-full bg-transparent border border-border rounded-xl px-4 py-3 text-sm focus:border-accent transition-colors"
-                placeholder="e.g. $1,000 – $3,000"
+                placeholder="Your estimated budget"
               />
-            </div>
-
-            <div>
-              <label htmlFor="message" className="text-xs text-text-secondary">
-                Message
-              </label>
+            </label>
+            <label>
+              What are you working on?
               <textarea
-                id="message"
+                maxLength={5000}
                 name="message"
                 required
-                rows={4}
-                className="mt-2 w-full bg-transparent border border-border rounded-xl px-4 py-3 text-sm focus:border-accent transition-colors resize-none"
-                placeholder="Tell me about your business and goals"
+                rows={2}
+                placeholder="A little about your project..."
               />
-            </div>
-
-            <button type="submit" className="btn-primary w-full py-3.5 text-sm">
-              {status === "submitted" ? "Message sent" : "Send message"}
+            </label>
+            <button className="button" type="submit">
+              Draft an email <span>↗</span>
             </button>
-
-            {status === "submitted" && (
-              <p className="text-xs text-text-secondary text-center">
-                Thanks — I&apos;ll reply within one business day.
-              </p>
-            )}
+            <p className="form-note" id="form-note" role="status">
+              {note}
+            </p>
           </form>
-        </Reveal>
+        </div>
       </div>
     </section>
   );

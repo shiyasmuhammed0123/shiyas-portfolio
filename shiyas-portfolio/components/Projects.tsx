@@ -1,68 +1,121 @@
-import SectionHeading from "@/components/ui/SectionHeading";
-import Reveal from "@/components/ui/Reveal";
-import { projects } from "@/lib/data";
+import { projects, academyProject } from "@/lib/data";
 
 export default function Projects() {
   return (
-    <section id="projects" className="section container-px mx-auto max-w-7xl">
-      <SectionHeading
-        eyebrow="Featured Work"
-        title="Results, not just deliverables"
-        description="A look at how strategy translated into measurable outcomes for real brands."
-      />
+    <section className="wrap section" id="work">
+      <div className="section-heading">
+        <div>
+          <p className="eyebrow">
+            <span className="accent">03 /</span> SELECTED WORK
+          </p>
+          <h2>
+            Selected <span className="outline-word">work.</span>
+          </h2>
+        </div>
+        <p>
+          A closer look at the challenges, the thinking, and the work behind my
+          campaigns.
+        </p>
+      </div>
 
-      <div className="mt-16 space-y-6">
-        {projects.map((project, i) => (
-          <Reveal key={project.title} delay={0.05 * i}>
-            <div className="glass glass-hover rounded-3xl p-8 md:p-10 grid lg:grid-cols-[1fr_1.1fr] gap-10">
-              <div className="relative aspect-video lg:aspect-auto rounded-2xl overflow-hidden bg-bg-secondary">
-                <div className="absolute inset-0 bg-radial-glow opacity-50" />
-                <div className="absolute inset-0 flex items-center justify-center text-text-secondary text-sm">
-                  Case study visual
-                </div>
-              </div>
-
-              <div className="flex flex-col justify-between">
-                <div>
-                  <span className="eyebrow">{project.category}</span>
-                  <h3 className="mt-3 font-display text-2xl font-semibold">
-                    {project.title}
-                  </h3>
-
-                  <dl className="mt-6 space-y-3 text-sm">
-                    <div>
-                      <dt className="text-text-secondary">Problem</dt>
-                      <dd className="mt-1">{project.problem}</dd>
-                    </div>
-                    <div>
-                      <dt className="text-text-secondary">Solution</dt>
-                      <dd className="mt-1">{project.solution}</dd>
-                    </div>
-                    <div>
-                      <dt className="text-text-secondary">Result</dt>
-                      <dd className="mt-1 text-text-primary font-medium">
-                        {project.result}
-                      </dd>
-                    </div>
-                  </dl>
-                </div>
-
-                <div className="mt-8 grid grid-cols-3 gap-4 border-t border-border pt-6">
-                  {project.metrics.map((metric) => (
-                    <div key={metric.label}>
-                      <div className="text-xl font-display font-semibold text-accent">
-                        {metric.value}
-                      </div>
-                      <div className="text-xs text-text-secondary mt-1">
-                        {metric.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
+      <div className="projects">
+        {projects.map((project) => (
+          <article className="project" key={project.id}>
+            <button
+              className="project-cover"
+              type="button"
+              data-project={project.id}
+              aria-expanded="false"
+              aria-controls={project.id}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                className="cover-art"
+                src={project.coverImage}
+                alt=""
+                width={1536}
+                height={1024}
+                loading="lazy"
+              />
+              <span className="cover-top">
+                <span>{project.coverLabel}</span>
+                <span className="cover-arrow" aria-hidden="true">
+                  ↗
+                </span>
+              </span>
+              <span className="cover-title">
+                {project.coverTitle.split("\n").map((line, i) => (
+                  <span key={i}>
+                    {line}
+                    {i === 0 && <br />}
+                  </span>
+                ))}
+              </span>
+              <span className="cover-bottom">
+                {project.coverBottom}{" "}
+                <span>{project.coverBottomRight}</span>
+              </span>
+            </button>
+            <div className="project-title">
+              <h3>{project.title}</h3>
+              <span>{project.tag}</span>
             </div>
-          </Reveal>
+            <p>{project.description}</p>
+            <details className="case" id={project.id}>
+              <summary>
+                Explore project <span>↗</span>
+              </summary>
+              <div>
+                <h4>The challenge</h4>
+                <p>{project.challenge}</p>
+                <h4>The approach</h4>
+                <p>{project.approach}</p>
+                <h4>The outcome</h4>
+                <p>{project.outcome}</p>
+              </div>
+            </details>
+          </article>
         ))}
+
+        {/* Wide academy project */}
+        <article className="project wide">
+          <div>
+            <p className="eyebrow accent">{academyProject.eyebrow}</p>
+            <h3>
+              {academyProject.title.split("\n").map((line, i) => (
+                <span key={i}>
+                  {line}
+                  {i === 0 && <br />}
+                </span>
+              ))}
+            </h3>
+            <p>{academyProject.description}</p>
+            <details className="case" id={academyProject.id}>
+              <summary>
+                Explore project <span>↗</span>
+              </summary>
+              <div>
+                <h4>The challenge</h4>
+                <p>{academyProject.challenge}</p>
+                <h4>The approach</h4>
+                <p>{academyProject.approach}</p>
+                <h4>The outcome</h4>
+                <p>{academyProject.outcome}</p>
+              </div>
+            </details>
+          </div>
+          <div className="academy-type" aria-hidden="true">
+            <span className="academy-overline">
+              A DIFFERENT KIND OF CLASSROOM.
+            </span>
+            <span>Create.</span>
+            <span>Connect.</span>
+            <span>Convert.</span>
+            <span className="academy-underline">
+              THE NEXT GENERATION OF CREATIVES
+            </span>
+          </div>
+        </article>
       </div>
     </section>
   );

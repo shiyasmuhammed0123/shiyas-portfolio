@@ -1,285 +1,117 @@
 export const profile = {
   name: "Muhammed Shiyas V P",
-  title:
-    "Digital Marketing Executive · SEO & GEO Specialist · Social Media Strategist",
+  title: "Digital Marketing Executive · SEO & GEO Specialist · Social Media Strategist",
   location: "Kerala, India",
   email: "shiyasmuhammed0123@gmail.com",
-  phone: "Your Phone Number",
   whatsapp: "https://wa.me/message/QZAL2SWRDYCOE1",
   linkedin: "https://linkedin.com/in/shiyasvp",
   instagram: "https://instagram.com/shiyasvp",
-  resumeUrl: "/resume.pdf",
-  availability: "Now accepting freelance projects",
+  availability: "Open for freelance projects",
   photo: "/images/portrait.webp",
 };
 
-export const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
-  { label: "Skills", href: "#skills" },
-  { label: "Insights", href: "#insights" },
-  { label: "Contact", href: "#contact" },
-];
-
-export const heroStats = [
-  { label: "Years of experience", value: "1+" },
-  { label: "Projects delivered", value: "20+" },
-  { label: "Core focus", value: "SEO · GEO · AI" },
-];
-
-export const trustLogos = [
-  { name: "Aprilia", logo: "/images/clients/aprilia.png" },
-  { name: "Vespa", logo: "/images/clients/vespa.png" },
-  { name: "Chetak", logo: "/images/clients/chetak.png" },
-  { name: "Renault", logo: "/images/clients/renault.png" },
-  { name: "Reno", logo: "/images/clients/reno.png" },
-  { name: "Brandlix", logo: "/images/clients/brandlix.png" },
-  { name: "Broastys", logo: "/images/clients/broastys.png" },
-  { name: "STV", logo: "/images/clients/stv.png" },
-  { name: "Tham", logo: "/images/clients/tham.png" },
-  { name: "ipcs", logo: "/images/clients/ipcs.png" },
-  { name: "melty", logo: "/images/clients/melty.png" },
-  { name: "springs", logo: "/images/clients/springs.png" },
-  { name: "trace", logo: "/images/clients/trace.png" },
-];
-
 export const services = [
   {
-    title: "SEO",
-    description:
-      "Technical audits, on-page structure, and content architecture built to rank and hold rank on Google.",
+    number: "01",
+    title: "SEO & AI search",
+    tags: "SEO · GEO · CONTENT",
+    body: "Help the right people find your brand on Google and in AI answers. Technical audits, on-page optimisation, content architecture, and Generative Engine Optimization built around relevant searches.",
+    icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 10.5h5m-2.5-2.5v5"/></svg>`,
   },
   {
-    title: "Generative Engine Optimization",
-    description:
-      "Positioning brands to be cited and recommended inside AI answers — ChatGPT, Gemini, and Perplexity search.",
+    number: "02",
+    title: "Social media & content",
+    tags: "STRATEGY · CREATIVE · COMMUNITY",
+    body: "Turn a scattered social presence into a consistent brand. Platform-specific content, editorial calendars, community management, and creative direction that give people a reason to engage.",
+    icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8m-8 3h5"/></svg>`,
   },
   {
-    title: "Social Media Marketing",
-    description:
-      "Platform-native content systems and community strategy that convert followers into customers.",
+    number: "03",
+    title: "Performance marketing",
+    tags: "META ADS · GOOGLE ADS",
+    body: "Reach potential customers with focused paid campaigns. Audience research, creative testing, campaign optimisation, and clear reporting around lead quality and cost per lead.",
+    icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="m12 12 9-9m-5 0h5v5"/></svg>`,
   },
   {
-    title: "Performance Marketing",
-    description:
-      "Meta and Google Ads campaigns engineered around cost-per-lead, not vanity impressions.",
-  },
-  {
-    title: "Personal Branding",
-    description:
-      "Positioning founders and experts as the trusted name in their category, on LinkedIn and beyond.",
-  },
-  {
-    title: "Content Marketing",
-    description:
-      "Editorial calendars and long-form content that compound into organic traffic month over month.",
-  },
-  {
-    title: "AI Marketing",
-    description:
-      "Workflow automation and AI-assisted research that ship campaigns faster without losing quality.",
-  },
-  {
-    title: "Website Strategy",
-    description:
-      "Conversion-first site structure that turns traffic into pipeline, not just page views.",
-  },
-  {
-    title: "Marketing Consultation",
-    description:
-      "A clear, prioritized growth roadmap for teams who need direction before they need execution.",
+    number: "04",
+    title: "Brand & digital strategy",
+    tags: "POSITIONING · WEBSITES · CONSULTING",
+    body: "Build a clearer direction for your business or personal brand. Positioning, conversion-focused website planning, AI-assisted marketing workflows, and a prioritised roadmap for growth.",
+    icon: `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></svg>`,
   },
 ];
 
 export const projects = [
   {
-    title: "SEO & Organic Growth Campaign",
-    category: "SEO · Organic Traffic",
-    problem: "Low search visibility and minimal organic traffic for the client website.",
-    solution:
-      "Conducted a full SEO audit, implemented on-page optimizations, built quality backlinks, and developed a content cluster strategy.",
-    result: "Significant improvement in keyword rankings and organic traffic within 3 months.",
-    metrics: [
-      { label: "Organic traffic", value: "+120%" },
-      { label: "Keyword rankings", value: "Top 10" },
-      { label: "Bounce rate", value: "-30%" },
-    ],
+    id: "case-search",
+    coverLabel: "01 / SEARCH MARKETING",
+    coverTitle: "Be the brand\nthey discover.",
+    coverBottom: "SEO & ORGANIC GROWTH",
+    coverBottomRight: "VIEW PROJECT",
+    coverImage: "/images/search-art.webp",
+    title: "SEO & organic growth",
+    tag: "SEO / CONTENT",
+    description: "Building a stronger search presence through technical improvements and a focused content strategy.",
+    challenge: "Low search visibility and limited organic traffic.",
+    approach: "A full SEO audit, on-page improvements, quality backlinks, and content clusters around relevant search intent.",
+    outcome: "Improved keyword rankings and organic traffic within three months.",
   },
   {
-    title: "Social Media Campaign",
-    category: "Social · Performance",
-    problem: "Low engagement and brand awareness on social media platforms.",
-    solution:
-      "Developed a content calendar, created platform-specific creative content, and managed community interactions.",
-    result: "Consistent growth in followers and engagement within 60 days.",
-    metrics: [
-      { label: "Follower growth", value: "+200%" },
-      { label: "Engagement rate", value: "+85%" },
-      { label: "Reach", value: "+3x" },
-    ],
+    id: "case-social",
+    coverLabel: "02 / SOCIAL & PERFORMANCE",
+    coverTitle: "Beyond\nthe scroll.",
+    coverBottom: "META ADS · SOCIAL MEDIA",
+    coverBottomRight: "VIEW PROJECT",
+    coverImage: "/images/social-art.webp",
+    title: "Social & lead generation",
+    tag: "META ADS / CREATIVE",
+    description: "Connecting platform-native content with targeted campaigns to grow reach and bring in enquiries.",
+    challenge: "Low engagement and no consistent system for generating leads.",
+    approach: "Content calendars, community management, targeted Facebook and Instagram campaigns, and A/B testing for creatives and landing pages.",
+    outcome: "More consistent lead flow, reduced cost per lead, and stronger social engagement.",
   },
-  {
-    title: "Meta Ads Lead Generation",
-    category: "Meta Ads · Performance",
-    problem: "No structured paid advertising system to generate leads consistently.",
-    solution:
-      "Created targeted Facebook & Instagram ad campaigns with A/B tested creatives and CRO-optimized landing pages.",
-    result: "Consistent monthly lead flow with reduced cost per lead.",
-    metrics: [
-      { label: "CTR", value: "3.8%" },
-      { label: "Cost / lead", value: "-40%" },
-      { label: "Leads / month", value: "+90%" },
-    ],
-  },
-  {
-    title: "Photography Academy Marketing",
-    category: "Branding · Content Marketing",
-    problem: "A photography academy struggling to reach prospective students online.",
-    solution:
-      "Built a complete digital marketing strategy including content marketing, social media management, and targeted ads.",
-    result: "Increased brand visibility and student inquiries significantly.",
-    metrics: [
-      { label: "Inquiries", value: "+150%" },
-      { label: "Social reach", value: "+4x" },
-      { label: "Brand awareness", value: "↑ High" },
-    ],
-  },
+];
+
+export const academyProject = {
+  id: "case-academy",
+  eyebrow: "EDUCATION / BRAND & CONTENT MARKETING",
+  title: "Putting a photography\nacademy in focus.",
+  description: "A complete digital strategy spanning content, social media, and targeted advertising to reach prospective students.",
+  challenge: "A photography academy needed to reach more prospective students online.",
+  approach: "Combined content marketing, social media management, and targeted advertising around the academy's training and creative community.",
+  outcome: "Increased brand visibility and student enquiries.",
+};
+
+export const toolkit = [
+  { abbr: "Ga", label: "Google Analytics" },
+  { abbr: "Sc", label: "Search Console" },
+  { abbr: "M", label: "Meta Ads" },
+  { abbr: "Ps", label: "Photoshop" },
+  { abbr: "Ai", label: "Illustrator" },
+  { abbr: "✳", label: "AI tools" },
 ];
 
 export const experience = [
   {
+    period: "CURRENT",
+    periodAccent: true,
     role: "Digital Marketing Executive",
-    company: "Legends Media Mastery, Kozhikode",
-    period: "Current",
-    points: [
-      "Own SEO, GEO, and paid social strategy across client accounts.",
-      "Built internal reporting dashboards tied to revenue, not just traffic.",
-      "Lead a small content and design pod for campaign execution.",
-      "Managed social media campaigns across multiple platforms.",
-      "Analyzed campaign performance and reported results.",
-    ],
+    company: "Legends Media Mastery · Kozhikode",
+    description: "SEO, GEO, paid social, content coordination, and campaign performance reporting.",
   },
   {
+    period: "PREVIOUS",
+    periodAccent: false,
     role: "Digital Marketing Associate",
     company: "Freelance & Agency Projects",
-    period: "Previous",
-    points: [
-      "Managed marketing operations for early-stage brands.",
-      "Directed client communication and campaign reporting.",
-      "Delivered content strategy across 15+ industries.",
-    ],
+    description: "Content strategy, marketing operations, client communication, and reporting for growing brands.",
   },
 ];
 
-export const education = [
-  {
-    degree: "Bachelor of Business Administration (BBA)",
-    institution: "IGNOU",
-    status: "Pursuing",
-  },
-  {
-    degree: "Diploma in Digital Marketing & Branding",
-    institution: "",
-    status: "Completed",
-  },
-];
-
-export const skills = [
-  { label: "SEO", level: 92 },
-  { label: "GEO (AI Search)", level: 88 },
-  { label: "Content Marketing", level: 90 },
-  { label: "Meta Ads", level: 85 },
-  { label: "Google Analytics", level: 87 },
-  { label: "Search Console", level: 89 },
-  { label: "Adobe Photoshop", level: 78 },
-  { label: "Adobe Illustrator", level: 72 },
-  { label: "Marketing Automation", level: 80 },
-  { label: "AI Tools", level: 85 },
-];
-
-export const certifications = [
-  {
-    name: "Google Ads Display Certification",
-    issuer: "Google Skillshop",
-    image: "/images/certifications/google-ads-display.jpg",
-  },
-  {
-    name: "Google Ads Measurement Certification",
-    issuer: "Google Skillshop",
-    image: "/images/certifications/google-ads-measurement.jpg",
-  },
-  {
-    name: "Google Analytics Individual Qualification",
-    issuer: "Google",
-    image: "/images/certifications/google-analytics-iq.jpg",
-  },
-  {
-    name: "Instagram Marketing Certification",
-    issuer: "Meta / Instagram",
-    image: "/images/certifications/instagram-certificate.jpg",
-  },
-];
-
-export const testimonials = [
-  {
-    quote:
-      "Shiyas rebuilt our organic strategy from scratch and we saw ranking movement within weeks, not quarters.",
-    name: "Sneha",
-    role: "Client",
-    photo: "/images/testimonials/sneha.jpg",
-  },
-  {
-    quote:
-      "The clearest, most data-driven marketer we've worked with. Every recommendation tied back to a number.",
-    name: "Vaishnav",
-    role: "Client",
-    photo: "/images/testimonials/vaishnav.jpg",
-  },
-  {
-    quote:
-      "His content strategy and social media management helped us grow our brand presence significantly.",
-    name: "Sajith",
-    role: "Client",
-    photo: "/images/testimonials/sajith.jpg",
-  },
-  {
-    quote:
-      "A remarkable digital marketer who understands both the creative and analytical sides of marketing.",
-    name: "Sulaim CK",
-    role: "Client",
-    photo: "/images/testimonials/sulaim-ck.webp",
-  },
-];
-
-export const process = [
-  { step: "Discover", detail: "Understand the business, audience, and goals before touching a single channel." },
-  { step: "Research", detail: "Audit competitors, keywords, and AI search visibility to find the real opportunity." },
-  { step: "Strategy", detail: "Build a prioritized roadmap tied to measurable business outcomes." },
-  { step: "Execution", detail: "Ship content, campaigns, and technical fixes on a disciplined schedule." },
-  { step: "Optimization", detail: "Read the data weekly and refine what's working, cut what isn't." },
-  { step: "Scale", detail: "Double down on proven channels and expand into new ones with confidence." },
-];
-
-export const insights = [
-  {
-    title: "Why GEO Is the Next SEO",
-    category: "AI Search",
-    excerpt:
-      "AI answers are becoming the new search results page. Here's how brands earn a place inside them.",
-  },
-  {
-    title: "The Local SEO Checklist for 2026",
-    category: "SEO",
-    excerpt:
-      "A practical, no-fluff checklist for ranking in local search this year.",
-  },
-  {
-    title: "Building a Personal Brand That Converts",
-    category: "Branding",
-    excerpt:
-      "Personal branding isn't about being loud — it's about being trusted. Here's the framework.",
-  },
+export const brands = [
+  { text: "Legends\nMedia Mastery", className: "" },
+  { text: "Vespa", className: "vespa" },
+  { text: "CHETAK", className: "" },
+  { text: "IPCS", extra: "GLOBAL", className: "" },
+  { text: "aprilia", className: "" },
 ];

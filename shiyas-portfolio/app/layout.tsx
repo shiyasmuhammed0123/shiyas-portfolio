@@ -1,19 +1,10 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
-import SmoothScrollProvider from "@/components/SmoothScrollProvider";
-import CursorGlow from "@/components/CursorGlow";
 import { profile } from "@/lib/data";
 
 const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
   display: "swap",
 });
 
@@ -26,7 +17,7 @@ export const metadata: Metadata = {
     template: `%s | ${profile.name}`,
   },
   description:
-    "Muhammed Shiyas V P helps businesses dominate Google, AI search, and social media with performance-driven digital marketing, SEO, GEO, and AI-powered strategy.",
+    "Muhammed Shiyas, digital marketer in Kerala. SEO, GEO, social media and performance marketing to help your brand get found and grow.",
   keywords: [
     "Digital Marketer in Kerala",
     "SEO Specialist",
@@ -58,6 +49,9 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
   },
   robots: { index: true, follow: true },
+  other: {
+    "theme-color": "#09090c",
+  },
 };
 
 export default function RootLayout({
@@ -106,8 +100,8 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body className="bg-bg text-text-primary antialiased">
+    <html lang="en" className={inter.className}>
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
@@ -116,10 +110,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
         />
-        <SmoothScrollProvider>
-          <CursorGlow />
-          {children}
-        </SmoothScrollProvider>
+        {children}
       </body>
     </html>
   );
