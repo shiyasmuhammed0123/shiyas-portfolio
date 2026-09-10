@@ -58,7 +58,7 @@ export default function Hero() {
             <div className="hero-photo">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={profile.photo}
+                src={profile.heroPhoto}
                 alt="Muhammed Shiyas, digital marketer in Kerala"
                 width={768}
                 height={1024}

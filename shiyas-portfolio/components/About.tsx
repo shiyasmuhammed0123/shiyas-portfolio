@@ -10,7 +10,7 @@ export default function About() {
         <div className="portrait">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={profile.photo}
+            src={profile.aboutPhoto}
             alt="Muhammed Shiyas V P"
             width={700}
             height={850}

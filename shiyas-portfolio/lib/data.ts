@@ -8,6 +8,8 @@ export const profile = {
   instagram: "https://instagram.com/shiyasvp",
   availability: "Open for freelance projects",
   photo: "/images/portrait.webp",
+  heroPhoto: "/images/hero-portrait.jpg",
+  aboutPhoto: "/images/about-portrait.png",
 };
 
 export const services = [
