@@ -15,6 +15,14 @@ export default function Brands() {
             IPCS <b>GLOBAL</b>
           </span>
           <span>aprilia</span>
+          <span className="brand-melt">
+            melt <b>Candy</b>
+          </span>
+          <span className="brand-renault">RENAULT</span>
+          <span className="brand-tag">TAG</span>
+          <span className="brand-brandlix">
+            <span>bi&gt;</span> brandlix
+          </span>
         </div>
       </div>
     </section>
