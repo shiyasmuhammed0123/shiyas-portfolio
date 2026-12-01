@@ -2,9 +2,8 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    remotePatterns: [
-      { protocol: "https", hostname: "images.unsplash.com" },
-    ],
+    // The site doesn't use next/image, so keep the optimizer endpoint off.
+    unoptimized: true,
   },
 };
 
