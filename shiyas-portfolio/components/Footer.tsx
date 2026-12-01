@@ -18,6 +18,7 @@ export default function Footer() {
         >
           Pause motion
         </button>
+        <Link href="/blog">Blog</Link>
         <a href="#top">Back to top ↑</a>
       </footer>
     </>

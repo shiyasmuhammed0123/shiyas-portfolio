@@ -43,6 +43,19 @@ Each case study has a `results` list. Add real figures there (e.g.
 `{ value: "+140%", label: "organic traffic in 3 months" }`) and a Results block appears
 on that page. New entries are added to the sitemap automatically.
 
+## Blog
+
+Posts are Markdown files in `content/blog/`. To publish a new post:
+
+1. Copy an existing file in `content/blog/` and rename it. The file name becomes the URL,
+   so use short words with hyphens, e.g. `google-ads-for-clinics-kerala.md` becomes
+   `/blog/google-ads-for-clinics-kerala`.
+2. Update the front matter at the top (`title`, `metaTitle`, `description`, `date`,
+   `category`, optional `service` and `keywords`). The fields are explained in `lib/blog.ts`.
+3. Write the article in Markdown. Use `##` for section headings (they become the
+   "In this article" list) and link to your service pages where it helps the reader.
+4. Commit and push. The post appears on `/blog`, on the homepage, and in the sitemap.
+
 ## Domain and SEO
 
 `siteUrl` in `lib/data.ts` is used for the canonical URL, sitemap, robots.txt and
