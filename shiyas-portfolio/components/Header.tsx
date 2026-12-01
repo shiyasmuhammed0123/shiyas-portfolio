@@ -33,6 +33,9 @@ export default function Header() {
         <a href="#work" data-nav="work">
           Work
         </a>
+        <a href="#experience" data-nav="experience">
+          Experience
+        </a>
         <a className="nav-contact" href="#contact" data-nav="contact">
           Let&apos;s talk <span aria-hidden="true">↗</span>
         </a>

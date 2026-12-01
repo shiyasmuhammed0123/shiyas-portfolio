@@ -7,7 +7,7 @@ export const profile = {
   location: "Kerala, India",
   email: "shiyasmuhammed0123@gmail.com",
   whatsapp: "https://wa.me/message/QZAL2SWRDYCOE1",
-  linkedin: "https://linkedin.com/in/shiyasvp",
+  linkedin: "https://www.linkedin.com/in/mhdshiyas",
   instagram: "https://instagram.com/shiyasvp",
   availability: "Taking select freelance projects",
   photo: "/images/portrait.webp",
@@ -90,24 +90,145 @@ export const toolkit = [
   { abbr: "Ga", label: "Google Analytics" },
   { abbr: "Sc", label: "Search Console" },
   { abbr: "M", label: "Meta Ads" },
+  { abbr: "G", label: "Google Ads" },
   { abbr: "Ps", label: "Photoshop" },
   { abbr: "Ai", label: "Illustrator" },
+  { abbr: "</>", label: "No-code & AI web builds" },
   { abbr: "✳", label: "AI tools" },
 ];
 
 export const experience = [
   {
-    period: "CURRENT",
-    periodAccent: true,
+    period: "NOV 2025 – PRESENT",
+    current: true,
     role: "Digital Marketing Executive",
-    company: "Legends Media Mastery · Kozhikode",
-    description: "SEO, GEO, paid social, content coordination, and campaign performance reporting.",
+    company: "Legends Media Mastery",
+    location: "Kozhikode",
+    description:
+      "Leading digital marketing for a photography and filmmaking academy: social media and reels, Meta Ads for student admissions, SEO, and performance reporting.",
+    highlights: [
+      "Meta Ads campaigns for quality leads, with budget and audience optimisation",
+      "SEO strategy to grow website visibility and organic traffic",
+      "Websites and landing pages built with no-code and AI-assisted tools",
+    ],
   },
   {
-    period: "PREVIOUS",
-    periodAccent: false,
-    role: "Digital Marketing Associate",
-    company: "Freelance & Agency Projects",
-    description: "Content strategy, marketing operations, client communication, and reporting for growing brands.",
+    period: "AUG 2024 – JUL 2025",
+    current: false,
+    role: "Executive Assistant & Digital Marketing Specialist",
+    company: "CyberWise Info Solutions",
+    location: "Perinthalmanna",
+    description:
+      "Social media and LinkedIn marketing, content creation, and web design, alongside day-to-day operations and client communication.",
+  },
+  {
+    period: "MAY 2024 – AUG 2024",
+    current: false,
+    role: "Digital Marketing Executive",
+    company: "Securetag Auditing & Consultancy",
+    location: "Perinthalmanna",
+    description:
+      "Ran digital marketing for a financial auditing and consultancy firm, including Google Ads and social media.",
+  },
+  {
+    period: "JAN 2024 – APR 2024",
+    current: false,
+    role: "Digital Marketing Intern",
+    company: "Etudemy",
+    location: "Perinthalmanna",
+    description:
+      "First hands-on role: digital marketing campaigns and graphic design for an education brand.",
+  },
+];
+
+export const education = [
+  {
+    period: "2025 – PRESENT",
+    title: "Bachelor of Business Administration (BBA)",
+    school: "Indira Gandhi National Open University (IGNOU)",
+  },
+  {
+    period: "2023 – 2024",
+    title: "Diploma in Digital Marketing & Branding",
+    school: "Etudemy Digital Academy, Perinthalmanna",
+  },
+];
+
+export const certifications = [
+  {
+    name: "Google Analytics Individual Qualification",
+    issuer: "Google Skillshop",
+    year: "2024",
+    category: "ANALYTICS",
+    url: "https://skillshop.exceedlms.com/student/award/aaDdef44fLqUgoev5iw5YwJY",
+  },
+  {
+    name: "Google Ads Display Certification",
+    issuer: "Google Skillshop",
+    year: "2024",
+    category: "PAID ADVERTISING",
+    url: "https://skillshop.credential.net/da27c132-51e1-4d07-9842-8c94266114dc",
+  },
+  {
+    name: "Google Ads Measurement Certification",
+    issuer: "Google Skillshop",
+    year: "2024",
+    category: "MEASUREMENT",
+    url: "https://skillshop.credential.net/40c7dbe8-bdd9-4801-8f86-26d37dede4a9",
+  },
+  {
+    name: "Google Ads Essential Training",
+    issuer: "LinkedIn Learning",
+    year: "2025",
+    category: "PAID ADVERTISING",
+    url: "https://www.linkedin.com/learning/certificates/295b861dc745fae4b59bf7de9392ba7964f3a25277d03ce644a5d896d3482e6f/",
+  },
+  {
+    name: "Social Media Marketing: Strategy and Optimization",
+    issuer: "LinkedIn Learning",
+    year: "2025",
+    category: "SOCIAL MEDIA",
+    url: "https://www.linkedin.com/learning/certificates/cbec617cc669ff8822922bd17b2804a89b2ba7aa1a0821eb0e8b70c0d885770b/",
+  },
+  {
+    name: "Creator Course",
+    issuer: "Instagram",
+    year: "2024",
+    category: "CONTENT",
+    url: "https://www.bornoninstagram.com/student/award/xTRypWqX1uDe3dKYTcTs7Ea4",
+  },
+  {
+    name: "Stand Out on Instagram",
+    issuer: "Instagram",
+    year: "2024",
+    category: "SOCIAL MEDIA",
+    url: "https://www.bornoninstagram.com/student/award/j9THXjFdnNz6koDnJjTTfZWu",
+  },
+];
+
+export const faqs = [
+  {
+    q: "Who is Muhammed Shiyas?",
+    a: "I'm a digital marketer based in Kerala, currently Digital Marketing Executive at Legends Media Mastery in Kozhikode (Calicut). I've worked in digital marketing since 2024 across education, IT and finance businesses, focusing on SEO, AI search (GEO), social media and Meta Ads.",
+  },
+  {
+    q: "What digital marketing services do you offer?",
+    a: "SEO and AI search optimisation, social media management and content, performance marketing on Meta Ads and Google Ads, and brand and website strategy, including landing pages built with no-code and AI-assisted tools.",
+  },
+  {
+    q: "Do you work with businesses outside Kozhikode?",
+    a: "Yes. I've worked with businesses in Kozhikode and Malappuram, and I'm happy to work with clients anywhere in Kerala, including Kochi and Thiruvananthapuram. I also take on remote projects for businesses across India and abroad.",
+  },
+  {
+    q: "What is GEO, and why does it matter for my business?",
+    a: "GEO (Generative Engine Optimization) is about getting your brand mentioned and cited in AI answers from tools like ChatGPT, Google AI Overviews, Gemini and Perplexity. More people now ask AI before they search, so being part of those answers is becoming as important as ranking on Google.",
+  },
+  {
+    q: "How long does SEO take to show results?",
+    a: "Technical fixes and on-page improvements can show movement within a few weeks. Steady growth in rankings and organic traffic usually takes three to six months, depending on your competition and where your website starts.",
+  },
+  {
+    q: "Are you available for freelance projects?",
+    a: "Yes, I take on a limited number of freelance projects alongside my current role. Share a few details through the form below or message me on WhatsApp and I'll reply within one working day.",
   },
 ];

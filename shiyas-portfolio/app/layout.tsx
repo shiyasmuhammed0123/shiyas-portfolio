@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { profile, siteUrl } from "@/lib/data";
+import { profile, siteUrl, faqs, education, certifications, experience } from "@/lib/data";
 import Analytics from "@/components/Analytics";
 
 const inter = Inter({
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: `%s | ${profile.name}`,
   },
   description:
-    "Muhammed Shiyas, digital marketer in Kerala. SEO, GEO, social media and performance marketing to help your brand get found and grow.",
+    "Muhammed Shiyas, digital marketer in Kozhikode, Kerala. SEO, GEO, social media and Meta Ads to help your brand get found and grow. Google-certified.",
   keywords: [
     "Digital Marketer in Kerala",
     "SEO Specialist",
@@ -63,12 +63,25 @@ export default function RootLayout({
     "@type": "Person",
     name: profile.name,
     jobTitle: "Digital Marketing Executive",
+    worksFor: { "@type": "Organization", name: experience[0].company },
+    alumniOf: education.map((item) => ({
+      "@type": "EducationalOrganization",
+      name: item.school,
+    })),
+    hasCredential: certifications.map((cert) => ({
+      "@type": "EducationalOccupationalCredential",
+      name: cert.name,
+      credentialCategory: "certificate",
+      recognizedBy: { "@type": "Organization", name: cert.issuer },
+      url: cert.url,
+    })),
     url: siteUrl,
     email: profile.email,
     image: `${siteUrl}${profile.photo}`,
     sameAs: [profile.linkedin, profile.instagram],
     address: {
       "@type": "PostalAddress",
+      addressLocality: "Kozhikode",
       addressRegion: "Kerala",
       addressCountry: "IN",
     },
@@ -98,6 +111,16 @@ export default function RootLayout({
     ],
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+
   return (
     <html lang="en" className={`${inter.className} ${inter.variable}`}>
       <body>
@@ -108,6 +131,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
         {children}
         <Analytics />

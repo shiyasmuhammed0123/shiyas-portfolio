@@ -47,7 +47,7 @@ export default function Hero() {
                 <strong>20+</strong> projects delivered
               </span>
               <span>
-                <strong>1+</strong> years of experience
+                <strong>2+</strong> years of experience
               </span>
             </div>
           </div>
