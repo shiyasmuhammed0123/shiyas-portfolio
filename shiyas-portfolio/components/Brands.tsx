@@ -8,7 +8,6 @@ const logos = [
   { src: "/images/logos/logo-aprilia.png", alt: "Aprilia" },
   { src: "/images/logos/logo-chetak.png", alt: "Chetak" },
   { src: "/images/logos/logo-onyx.png", alt: "Onyx Aqua & Pet Studio" },
-  { src: "/images/logos/logo-legends-media.png", alt: "Legends Media Mastery" },
 ];
 
 function LogoSet() {

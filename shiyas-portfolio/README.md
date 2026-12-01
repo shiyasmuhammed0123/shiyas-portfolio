@@ -44,8 +44,31 @@ structured data. Change it there when the domain changes.
 
 ## Contact form
 
-The form in `components/Contact.tsx` opens the visitor's email app with a pre-filled
-message to the address in `lib/data.ts`. It does not send anything from a server.
+The form in `components/Contact.tsx` sends messages through [Web3Forms](https://web3forms.com)
+when `NEXT_PUBLIC_WEB3FORMS_KEY` is set. Get a free access key there (it emails it to you
+and sends submissions to that inbox). Without the key, the form falls back to opening
+the visitor's email app with a pre-filled message.
+
+## Analytics
+
+Google Analytics 4 loads only when `NEXT_PUBLIC_GA_ID` is set (e.g. `G-XXXXXXXXXX`).
+Code is in `components/Analytics.tsx` and `lib/analytics.ts`. Events sent:
+
+- `generate_lead`: contact form sent (`method`: `contact_form` or `email_draft`)
+- `contact_whatsapp_click`, `contact_email_click`: WhatsApp / email link clicks (`placement`: which section)
+- `social_click`: LinkedIn / Instagram link clicks (`network`, `placement`)
+
+Mark `generate_lead`, `contact_whatsapp_click` and `contact_email_click` as key events
+(conversions) in GA4 → Admin → Events.
+
+## Environment variables
+
+Set these in Vercel → Project → Settings → Environment Variables, then redeploy:
+
+| Name | What it's for |
+| --- | --- |
+| `NEXT_PUBLIC_WEB3FORMS_KEY` | Contact form delivery |
+| `NEXT_PUBLIC_GA_ID` | Google Analytics 4 measurement ID |
 
 ## Deploying
 

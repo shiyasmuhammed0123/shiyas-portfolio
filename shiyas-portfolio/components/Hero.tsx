@@ -9,7 +9,7 @@ export default function Hero() {
 
       <div className="wrap hero-inner">
         <div className="hero-top">
-          <p className="eyebrow">INDEPENDENT DIGITAL MARKETER</p>
+          <p className="eyebrow">DIGITAL MARKETER · KERALA</p>
           <span className="availability">
             <i /> {profile.availability}
           </span>
