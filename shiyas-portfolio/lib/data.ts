@@ -1,3 +1,6 @@
+// The site's public address. Used for canonical URLs, sitemap, robots and social previews.
+export const siteUrl = "https://shiyas-portfolio.vercel.app";
+
 export const profile = {
   name: "Muhammed Shiyas V P",
   title: "Digital Marketing Executive · SEO & GEO Specialist · Social Media Strategist",
@@ -9,7 +12,6 @@ export const profile = {
   availability: "Open for freelance projects",
   photo: "/images/portrait.webp",
   heroPhoto: "/images/hero-portrait.jpg",
-  aboutPhoto: "/images/about-portrait.png",
 };
 
 export const services = [
@@ -108,12 +110,4 @@ export const experience = [
     company: "Freelance & Agency Projects",
     description: "Content strategy, marketing operations, client communication, and reporting for growing brands.",
   },
-];
-
-export const brands = [
-  { text: "Legends\nMedia Mastery", className: "" },
-  { text: "Vespa", className: "vespa" },
-  { text: "CHETAK", className: "" },
-  { text: "IPCS", extra: "GLOBAL", className: "" },
-  { text: "aprilia", className: "" },
 ];

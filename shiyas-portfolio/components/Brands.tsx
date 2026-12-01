@@ -4,6 +4,11 @@ const logos = [
   { src: "/images/logos/logo-redcomma.png", alt: "Red Comma" },
   { src: "/images/logos/logo-brandlix.png", alt: "Brandlix" },
   { src: "/images/logos/logo-trace.png", alt: "Trace" },
+  { src: "/images/logos/logo-vespa.png", alt: "Vespa" },
+  { src: "/images/logos/logo-aprilia.png", alt: "Aprilia" },
+  { src: "/images/logos/logo-chetak.png", alt: "Chetak" },
+  { src: "/images/logos/logo-onyx.png", alt: "Onyx Aqua & Pet Studio" },
+  { src: "/images/logos/logo-legends-media.png", alt: "Legends Media Mastery" },
 ];
 
 function LogoSet() {

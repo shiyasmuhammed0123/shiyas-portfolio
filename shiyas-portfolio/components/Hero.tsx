@@ -60,8 +60,8 @@ export default function Hero() {
               <img
                 src={profile.heroPhoto}
                 alt="Muhammed Shiyas, digital marketer in Kerala"
-                width={768}
-                height={1024}
+                width={1024}
+                height={923}
                 fetchPriority="high"
               />
               <span className="image-name">

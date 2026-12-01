@@ -1,14 +1,13 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { profile } from "@/lib/data";
+import { profile, siteUrl } from "@/lib/data";
 
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
+  variable: "--font-inter",
 });
-
-const siteUrl = "https://shiyasvp.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -39,19 +38,18 @@ export const metadata: Metadata = {
     description:
       "Performance-driven SEO, GEO, AI marketing, and social strategy that turns attention into measurable business growth.",
     siteName: profile.name,
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${profile.name} | Digital Marketing Executive`,
     description:
       "SEO, GEO, and AI-powered marketing strategy that turns attention into measurable growth.",
-    images: ["/og-image.jpg"],
   },
   robots: { index: true, follow: true },
-  other: {
-    "theme-color": "#09090c",
-  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#09090c",
 };
 
 export default function RootLayout({
@@ -100,7 +98,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={inter.className}>
+    <html lang="en" className={`${inter.className} ${inter.variable}`}>
       <body>
         <script
           type="application/ld+json"

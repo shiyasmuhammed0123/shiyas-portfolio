@@ -12,8 +12,8 @@ export default function About() {
           <img
             src={profile.photo}
             alt="Muhammed Shiyas V P"
-            width={700}
-            height={850}
+            width={768}
+            height={1024}
             loading="lazy"
           />
           <div className="portrait-caption">

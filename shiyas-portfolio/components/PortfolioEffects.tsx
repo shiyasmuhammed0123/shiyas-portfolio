@@ -175,6 +175,7 @@ export default function PortfolioEffects() {
 
     // ── Scroll reveal via IntersectionObserver ──
     let revealObserver: IntersectionObserver | null = null;
+    let heroObserver: IntersectionObserver | null = null;
     if ("IntersectionObserver" in window) {
       revealObserver = new IntersectionObserver(
         (entries) => {
@@ -203,7 +204,7 @@ export default function PortfolioEffects() {
       }
       // Hero visibility observer for canvas perf
       if (hero) {
-        const heroObserver = new IntersectionObserver((entries) => {
+        heroObserver = new IntersectionObserver((entries) => {
           heroVisible = entries[0].isIntersecting;
           syncMotion();
         });
@@ -256,14 +257,11 @@ export default function PortfolioEffects() {
       }
     }
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener(
-      "resize",
-      () => {
-        resizeCanvas();
-        updateScroll();
-      },
-      { passive: true }
-    );
+    function onResize() {
+      resizeCanvas();
+      updateScroll();
+    }
+    window.addEventListener("resize", onResize, { passive: true });
     if (document.fonts) {
       document.fonts.ready.then(() => {
         resizeCanvas();
@@ -385,6 +383,9 @@ export default function PortfolioEffects() {
       finePointer.removeEventListener("change", resetPointerEffects);
       document.removeEventListener("visibilitychange", syncMotion);
       window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onResize);
+      revealObserver?.disconnect();
+      heroObserver?.disconnect();
       cardHandlers.forEach(({ el, move, leave }) => {
         el.removeEventListener("pointermove", move);
         el.removeEventListener("pointerleave", leave);
