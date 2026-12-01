@@ -30,8 +30,18 @@ public/images/           Photos, project art and brand logos
 
 ## Editing content
 
-Most text on the page (profile, services, projects, toolkit, experience) lives in
-`lib/data.ts`. The brand logos in the slider are listed in `components/Brands.tsx`.
+Most text on the homepage (profile, services, projects, toolkit, experience,
+certifications, FAQ) lives in `lib/data.ts`. The brand logos in the slider are listed
+in `components/Brands.tsx`.
+
+## Service and case study pages
+
+- `/services/[slug]`: content in `lib/service-pages.ts`, template in `app/services/[slug]/page.tsx`
+- `/work/[slug]`: content in `lib/case-studies.ts`, template in `app/work/[slug]/page.tsx`
+
+Each case study has a `results` list. Add real figures there (e.g.
+`{ value: "+140%", label: "organic traffic in 3 months" }`) and a Results block appears
+on that page. New entries are added to the sitemap automatically.
 
 ## Domain and SEO
 

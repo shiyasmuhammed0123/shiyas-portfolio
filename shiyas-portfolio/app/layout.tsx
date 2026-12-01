@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { profile, siteUrl, faqs, education, certifications, experience } from "@/lib/data";
+import { profile, siteUrl, education, certifications, experience } from "@/lib/data";
 import Analytics from "@/components/Analytics";
 
 const inter = Inter({
@@ -13,20 +13,21 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} | Digital Marketing Executive, SEO & GEO Specialist`,
+    default: "Digital Marketer in Kerala | SEO & GEO Expert | Muhammed Shiyas",
     template: `%s | ${profile.name}`,
   },
   description:
-    "Muhammed Shiyas, digital marketer in Kozhikode, Kerala. SEO, GEO, social media and Meta Ads to help your brand get found and grow. Google-certified.",
+    "Muhammed Shiyas is a digital marketer in Kerala, based in Kozhikode. SEO and GEO, social media marketing, and Meta Ads and Google Ads that help businesses get found and grow.",
   keywords: [
     "Digital Marketer in Kerala",
-    "SEO Specialist",
-    "GEO Expert",
-    "Social Media Marketing",
-    "AI Marketing",
-    "Performance Marketing",
-    "Personal Branding",
-    "Content Strategy",
+    "Digital Marketing Expert Kerala",
+    "Freelance Digital Marketer Kerala",
+    "SEO Expert Kerala",
+    "SEO Services in Kerala",
+    "GEO Expert Kerala",
+    "Social Media Marketing Kerala",
+    "Meta Ads Expert Kerala",
+    "Digital Marketer in Kozhikode",
     "Generative Engine Optimization",
   ],
   authors: [{ name: profile.name }],
@@ -35,16 +36,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: `${profile.name} | Digital Marketing Executive, SEO & GEO Specialist`,
+    title: "Digital Marketer in Kerala | SEO & GEO Expert | Muhammed Shiyas",
     description:
-      "Performance-driven SEO, GEO, AI marketing, and social strategy that turns attention into measurable business growth.",
+      "SEO and GEO, social media and Meta Ads for businesses in Kerala. Turning attention into measurable growth.",
     siteName: profile.name,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} | Digital Marketing Executive`,
+    title: "Digital Marketer in Kerala | Muhammed Shiyas",
     description:
-      "SEO, GEO, and AI-powered marketing strategy that turns attention into measurable growth.",
+      "SEO, GEO, social media and Meta Ads for businesses in Kerala.",
   },
   robots: { index: true, follow: true },
 };
@@ -98,9 +99,18 @@ export default function RootLayout({
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    name: `${profile.name} — Digital Marketing`,
+    name: `${profile.name}, Digital Marketer in Kerala`,
     url: siteUrl,
-    areaServed: "Worldwide",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Kozhikode",
+      addressRegion: "Kerala",
+      addressCountry: "IN",
+    },
+    areaServed: [
+      { "@type": "State", name: "Kerala" },
+      { "@type": "Country", name: "India" },
+    ],
     provider: { "@type": "Person", name: profile.name },
     serviceType: [
       "SEO",
@@ -109,16 +119,6 @@ export default function RootLayout({
       "Performance Marketing",
       "Personal Branding",
     ],
-  };
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map((item) => ({
-      "@type": "Question",
-      name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
-    })),
   };
 
   return (
@@ -131,10 +131,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
         {children}
         <Analytics />

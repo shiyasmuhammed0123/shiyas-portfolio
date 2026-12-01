@@ -38,8 +38,8 @@ export default function About() {
           Measurable impact.
         </h2>
         <p>
-          I&apos;m a digital marketer who brings strategy, content, and
-          performance together. I help businesses show up where their customers
+          I&apos;m a digital marketer in Kerala who brings strategy, content,
+          and performance together. I help businesses show up where their customers
           are searching, scrolling, and making decisions.
         </p>
         <p>

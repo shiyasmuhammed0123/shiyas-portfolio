@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <>
@@ -5,9 +7,9 @@ export default function Footer() {
         let&apos;s grow<span> together.</span>
       </div>
       <footer className="wrap">
-        <a href="#home" className="logo">
+        <Link href="/" className="logo">
           shiyas<span>.</span>
-        </a>
+        </Link>
         <span>© {new Date().getFullYear()} Muhammed Shiyas V P</span>
         <button
           className="motion-toggle"
@@ -16,7 +18,7 @@ export default function Footer() {
         >
           Pause motion
         </button>
-        <a href="#home">Back to top ↑</a>
+        <a href="#top">Back to top ↑</a>
       </footer>
     </>
   );

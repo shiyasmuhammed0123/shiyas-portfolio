@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { projects, academyProject } from "@/lib/data";
 
 export default function Projects() {
@@ -72,6 +73,9 @@ export default function Projects() {
                 <p>{project.approach}</p>
                 <h4>The outcome</h4>
                 <p>{project.outcome}</p>
+                <Link className="case-more" href={`/work/${project.slug}`}>
+                  Read the full case study ↗
+                </Link>
               </div>
             </details>
           </article>
@@ -101,6 +105,12 @@ export default function Projects() {
                 <p>{academyProject.approach}</p>
                 <h4>The outcome</h4>
                 <p>{academyProject.outcome}</p>
+                <Link
+                  className="case-more"
+                  href={`/work/${academyProject.slug}`}
+                >
+                  Read the full case study ↗
+                </Link>
               </div>
             </details>
           </div>

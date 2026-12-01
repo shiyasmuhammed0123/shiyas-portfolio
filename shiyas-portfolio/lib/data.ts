@@ -17,6 +17,8 @@ export const profile = {
 export const services = [
   {
     number: "01",
+    slug: "seo-services-kerala",
+    linkLabel: "SEO services in Kerala",
     title: "SEO & AI search",
     tags: "SEO · GEO · CONTENT",
     body: "Help the right people find your brand on Google and in AI answers. Technical audits, on-page optimisation, content architecture, and Generative Engine Optimization built around relevant searches.",
@@ -24,6 +26,8 @@ export const services = [
   },
   {
     number: "02",
+    slug: "social-media-marketing-kerala",
+    linkLabel: "Social media marketing in Kerala",
     title: "Social media & content",
     tags: "STRATEGY · CREATIVE · COMMUNITY",
     body: "Turn a scattered social presence into a consistent brand. Platform-specific content, editorial calendars, community management, and creative direction that give people a reason to engage.",
@@ -31,6 +35,8 @@ export const services = [
   },
   {
     number: "03",
+    slug: "performance-marketing-kerala",
+    linkLabel: "Meta Ads & Google Ads in Kerala",
     title: "Performance marketing",
     tags: "META ADS · GOOGLE ADS",
     body: "Reach potential customers with focused paid campaigns. Audience research, creative testing, campaign optimisation, and clear reporting around lead quality and cost per lead.",
@@ -38,6 +44,8 @@ export const services = [
   },
   {
     number: "04",
+    slug: "digital-marketing-strategy-kerala",
+    linkLabel: "Digital strategy & websites in Kerala",
     title: "Brand & digital strategy",
     tags: "POSITIONING · WEBSITES · CONSULTING",
     body: "Build a clearer direction for your business or personal brand. Positioning, conversion-focused website planning, AI-assisted marketing workflows, and a prioritised roadmap for growth.",
@@ -48,6 +56,7 @@ export const services = [
 export const projects = [
   {
     id: "case-search",
+    slug: "seo-organic-growth",
     coverLabel: "01 / SEARCH MARKETING",
     coverTitle: "Be the brand\nthey discover.",
     coverBottom: "SEO & ORGANIC GROWTH",
@@ -62,6 +71,7 @@ export const projects = [
   },
   {
     id: "case-social",
+    slug: "social-media-lead-generation",
     coverLabel: "02 / SOCIAL & PERFORMANCE",
     coverTitle: "Beyond\nthe scroll.",
     coverBottom: "META ADS · SOCIAL MEDIA",
@@ -78,6 +88,7 @@ export const projects = [
 
 export const academyProject = {
   id: "case-academy",
+  slug: "photography-academy-kerala",
   eyebrow: "EDUCATION / BRAND & CONTENT MARKETING",
   title: "Putting a photography\nacademy in focus.",
   description: "A complete digital strategy spanning content, social media, and targeted advertising to reach prospective students.",

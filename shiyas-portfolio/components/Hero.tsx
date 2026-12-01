@@ -9,7 +9,7 @@ export default function Hero() {
 
       <div className="wrap hero-inner">
         <div className="hero-top">
-          <p className="eyebrow">DIGITAL MARKETER · KERALA</p>
+          <p className="eyebrow">DIGITAL MARKETER IN KERALA</p>
           <span className="availability">
             <i /> {profile.availability}
           </span>
@@ -29,8 +29,9 @@ export default function Hero() {
               </span>
             </h1>
             <p className="hero-description">
-              Creative thinking. Clear strategy. I help brands get discovered,
-              connect with the right people, and turn interest into action.
+              Creative thinking. Clear strategy. I help brands in Kerala get
+              discovered, connect with the right people, and turn interest into
+              action.
             </p>
             <div className="hero-actions">
               <a className="button" href="#work">

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { services } from "@/lib/data";
 
 export default function Services() {
@@ -16,8 +17,8 @@ export default function Services() {
             </h2>
           </div>
           <p>
-            From getting discovered to getting enquiries, I connect the pieces of
-            your digital presence.
+            From getting discovered to getting enquiries, I help businesses in
+            Kerala connect the pieces of their digital presence.
           </p>
         </div>
 
@@ -36,6 +37,9 @@ export default function Services() {
               </summary>
               <div className="service-body">
                 <p>{service.body}</p>
+                <Link className="text-link" href={`/services/${service.slug}`}>
+                  {service.linkLabel} ↗
+                </Link>
               </div>
             </details>
           ))}
