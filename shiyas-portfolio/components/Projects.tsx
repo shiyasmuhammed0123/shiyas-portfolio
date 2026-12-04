@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { projects, academyProject } from "@/lib/data";
+import { projects, academyProject, featuredProject } from "@/lib/data";
 
 export default function Projects() {
   return (
@@ -20,8 +20,54 @@ export default function Projects() {
       </div>
 
       <div className="projects">
-        {projects.map((project) => (
-          <article className="project" key={project.id}>
+        {/* Wide featured project with results */}
+        <article className="project wide featured">
+          <div>
+            <p className="eyebrow accent">{featuredProject.eyebrow}</p>
+            <h3>
+              {featuredProject.title.split("\n").map((line, i) => (
+                <span key={i}>
+                  {line}
+                  {i === 0 && <br />}
+                </span>
+              ))}
+            </h3>
+            <p>{featuredProject.description}</p>
+            <details className="case" id={featuredProject.id}>
+              <summary>
+                Explore project <span>↗</span>
+              </summary>
+              <div>
+                <h4>The challenge</h4>
+                <p>{featuredProject.challenge}</p>
+                <h4>The approach</h4>
+                <p>{featuredProject.approach}</p>
+                <h4>The outcome</h4>
+                <p>{featuredProject.outcome}</p>
+                <Link
+                  className="case-more"
+                  href={`/work/${featuredProject.slug}`}
+                >
+                  Read the full case study ↗
+                </Link>
+              </div>
+            </details>
+          </div>
+          <dl className="featured-stats">
+            {featuredProject.stats.map((stat) => (
+              <div key={stat.label}>
+                <dt>{stat.label}</dt>
+                <dd>{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </article>
+
+        {projects.map((project, i) => (
+          <article
+            className={i === 1 ? "project project-offset" : "project"}
+            key={project.id}
+          >
             <button
               className="project-cover"
               type="button"

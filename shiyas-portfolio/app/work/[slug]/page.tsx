@@ -140,6 +140,19 @@ export default async function CaseStudyPage({ params }: Props) {
             </ul>
           )}
         </div>
+
+        {study.learnings && study.learnings.length > 0 && (
+          <div className="case-section">
+            <p className="eyebrow">KEY LEARNINGS</p>
+            <ul className="case-learnings">
+              {study.learnings.map((item) => (
+                <li key={item.title}>
+                  <strong>{item.title}</strong> {item.body}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </article>
 
       <section className="wrap section page-block page-split">

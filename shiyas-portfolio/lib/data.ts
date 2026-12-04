@@ -86,6 +86,22 @@ export const projects = [
   },
 ];
 
+export const featuredProject = {
+  id: "case-onyx",
+  slug: "onyx-aqua-meta-ads",
+  eyebrow: "E-COMMERCE / META ADS",
+  title: "From boosted posts to\na 15x ROAS sales engine.",
+  description: "Onyx Aqua, an online aquarium store, moved its Meta budget from Instagram boosts to catalogue sales campaigns.",
+  challenge: "Ad budget spent on boosted posts that brought clicks, not sales.",
+  approach: "Catalogue sales campaigns, retargeting and weekly creative testing on Meta.",
+  outcome: "15.7x ROAS and 600+ purchases a week within six weeks.",
+  stats: [
+    { value: "15.7x", label: "RETURN ON AD SPEND" },
+    { value: "₹14.9L", label: "REVENUE FROM META ADS" },
+    { value: "2,393", label: "PURCHASES IN 6 WEEKS" },
+  ],
+};
+
 export const academyProject = {
   id: "case-academy",
   slug: "photography-academy-kerala",

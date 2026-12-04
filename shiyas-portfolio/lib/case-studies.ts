@@ -15,10 +15,73 @@ export type CaseStudy = {
   approach: { title: string; body: string }[];
   outcome: string;
   results: { value: string; label: string }[];
+  learnings?: { title: string; body: string }[];
   services: string[];
 };
 
 export const caseStudies: CaseStudy[] = [
+  {
+    slug: "onyx-aqua-meta-ads",
+    metaTitle: "Onyx Aqua: Meta Ads E-commerce Case Study",
+    metaDescription:
+      "How an online aquarium store moved its Meta budget from boosted Instagram posts to catalogue sales campaigns and reached a 15.7x return on ad spend in six weeks.",
+    eyebrow: "CASE STUDY · E-COMMERCE / META ADS",
+    h1: "Onyx Aqua: from boosted posts to a 15x ROAS sales engine.",
+    summary:
+      "How an online aquarium store moved its Meta budget from Instagram boosts to catalogue sales campaigns, and grew to 600+ tracked purchases a week.",
+    facts: [
+      { label: "Industry", value: "E-commerce: aquarium & pet supplies" },
+      {
+        label: "Services",
+        value: "Performance marketing, Meta catalogue ads, retargeting, creative testing",
+      },
+      { label: "Channels", value: "Facebook, Instagram, Shopify" },
+      { label: "Timeline", value: "6 weeks (Oct to Dec 2026)" },
+    ],
+    challenge:
+      "Onyx Aqua sells more than 1,400 aquarium products on Shopify and was already getting around 80 orders a day. But its Meta budget, about ₹26,000 a month, went into boosted Instagram posts built for link clicks. They brought traffic, not tracked sales, and the checkout app removed referrer data, so nobody could see which ads actually sold anything.",
+    approach: [
+      {
+        title: "Catalogue sales campaigns",
+        body: "Connected the Shopify catalogue to Meta and rebuilt the account around purchase-optimised catalogue ads, starting with one campaign across all products, then separate campaigns for best-selling product sets.",
+      },
+      {
+        title: "Retargeting",
+        body: "Launched a catalogue retargeting campaign that shows shoppers the exact products they viewed or left in their cart.",
+      },
+      {
+        title: "Creative testing",
+        body: "Tested product videos, posters and caption variations, then moved budget weekly from weak ads to winners. A video ad that dropped below 1x ROAS was paused, and its budget went to the equipment set running at 26x.",
+      },
+      {
+        title: "Tracking & reporting",
+        body: "Checked pixel purchase events against Shopify orders, added UTM tags to every ad and reported weekly, so budget followed real sales. Also moved every ad to a new Facebook Page mid-campaign without a drop in results.",
+      },
+    ],
+    outcome:
+      "In six weeks, Meta ads generated ₹14.9 lakh in tracked revenue from ₹95,000 in spend, a 15.7x return. Weekly purchases grew from 220 to 603 while cost per purchase fell from ₹42 to ₹35. Store orders rose from about 80 to over 100 a day in the first ten days, with ad spend at roughly 3% of sales.",
+    results: [
+      { value: "15.7x", label: "Return on ad spend" },
+      { value: "₹14.9L", label: "Revenue from Meta ads" },
+      { value: "2,393", label: "Purchases" },
+      { value: "₹40", label: "Cost per purchase" },
+    ],
+    learnings: [
+      {
+        title: "Optimise for the sale, not the click.",
+        body: "The same budget that bought link clicks with zero tracked purchases produced hundreds of purchases once campaigns were optimised for sales.",
+      },
+      {
+        title: "Let the catalogue do the work.",
+        body: "With 1,400+ products, catalogue ads beat hand-picked creatives on almost every week.",
+      },
+      {
+        title: "Judge ads on real orders.",
+        body: "Comparing Meta's numbers with Shopify orders every week kept budget out of ads that only looked good in Ads Manager.",
+      },
+    ],
+    services: ["performance-marketing-kerala", "social-media-marketing-kerala"],
+  },
   {
     slug: "seo-organic-growth",
     metaTitle: "SEO Case Study: Organic Growth",
